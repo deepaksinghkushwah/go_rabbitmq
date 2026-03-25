@@ -1,0 +1,20 @@
+.
+|-- README.md
+|-- api
+|   `-- main.go
+|-- common
+|   |-- rabbitmq.go
+|   `-- types.go
+|-- docker-compose.yml
+|-- go.mod
+|-- go.sum
+|-- producer
+|   `-- main.go
+|-- structure.txt
+`-- worker
+    |-- booking
+    |   `-- booking_worker.go
+    `-- email
+        `-- email_worker.go
+
+6 directories, 11 files
