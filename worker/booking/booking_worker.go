@@ -5,7 +5,6 @@ import (
 	"encoding/json"
 	"log"
 	"mini-booking/common"
-	"time"
 )
 
 func main() {
@@ -45,7 +44,7 @@ func main() {
 				job.UserID, job.TrainID, job.Seat)
 
 			// simulate DB + business logic
-			time.Sleep(3 * time.Second)
+			//time.Sleep(3 * time.Second)
 
 			log.Println("Booking completed for seat:", job.Seat)
 

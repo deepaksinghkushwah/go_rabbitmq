@@ -5,7 +5,6 @@ import (
 	"encoding/json"
 	"log"
 	"mini-booking/common"
-	"time"
 )
 
 type Job struct {
@@ -52,7 +51,7 @@ func main() {
 			log.Println("Processing:", job.Email)
 
 			// simulate work
-			time.Sleep(3 * time.Second)
+			//time.Sleep(3 * time.Second)
 
 			log.Println("Done:", job.Email)
 
